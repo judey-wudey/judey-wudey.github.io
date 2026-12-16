@@ -1,0 +1,26 @@
+body {
+  background-color: #1d1a2b;   /* dark navy */
+  color: #dfe3e8;              /* off-white text */
+  font-family: "Courier New", Courier, monospace;
+}
+
+h1, h2 {
+  color: #ff5c8a;              /* pink headings */
+  font-family: Impact, "Arial Black", sans-serif;
+}
+
+a {
+  color: #8fb8de;              /* light blue links */
+}
+
+.header, .favorites, .media {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #2b2740;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
